@@ -1,55 +1,59 @@
-﻿# Hi, I'm Sovereign 👋
+﻿# Sovereign 👋
 
-### Aspiring Software Developer | Python | Backend | AI Integration
+### Aspiring Software Developer
+**Python · Backend Development · AI Integration · C++**
 
-I'm an aspiring software developer interested in building practical applications, developing backend systems, and integrating AI into software.
+I'm an aspiring software developer focused on building practical applications and developing strong software engineering fundamentals.
 
-I enjoy learning by building projects, solving problems, and exploring how software works under the hood.
+I enjoy learning through projects, exploring backend technologies, and turning ideas into working software.
 
 ---
 
-## 🚀 Current Focus
+## 🚀 Focus Areas
 
-- Python development
-- Backend engineering
-- REST API development
-- SQL and database design
+- Python application development
+- Backend engineering and REST APIs
+- Database design and SQL
 - AI integration
 - C++ and Computer Science fundamentals
 
-## 🛠️ Technologies & Tools
+## 🧰 Tech Stack
 
 **Languages**
 
-- Python
-- C++
-- SQL
-- HTML & CSS
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frameworks & Tools**
+**Frameworks and Tools**
 
-- Flask
-- Django
-- FastAPI
-- Git & GitHub
-- Visual Studio Code
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🎯 Learning Goals
+## 🎯 Currently Learning
 
-- Build reliable backend applications
-- Design and develop REST APIs
-- Improve database and software architecture skills
-- Create applications with AI-powered features
-- Strengthen algorithms and problem-solving abilities
+- Building RESTful APIs
+- Authentication and database integration
+- Software architecture and clean code
+- Automated testing
+- Docker and CI/CD fundamentals
+- Algorithms and data structures
 
-## 📌 About My GitHub
+## 📂 Featured Work
 
-This is where I document my learning journey, publish projects, experiment with technologies, and improve my development skills.
+My repositories showcase my learning progress, experiments, and practical software projects.
 
-## 📫 Connect
+More projects coming soon.
+
+## 📫 Contact
 
 - GitHub: [@soveregn67](https://github.com/soveregn67)
 
 ---
 
-*Building, learning, and improving — one project at a time.*
+*Learn consistently. Build practically. Improve continuously.*
